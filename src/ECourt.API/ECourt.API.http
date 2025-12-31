@@ -1,0 +1,6 @@
+@ECourt.API_HostAddress = http://localhost:5085
+
+GET {{ECourt.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

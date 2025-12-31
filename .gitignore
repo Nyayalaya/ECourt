@@ -1,0 +1,9 @@
+.vs/ 
+bin/ 
+obj/ 
+appsettings.json 
+appsettings.*.json 
+*.dll 
+*.exe 
+*.pdb 
+*.log 
